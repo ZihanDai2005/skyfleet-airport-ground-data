@@ -1,0 +1,267 @@
+{
+ "icao": "RCTP",
+ "vectors": "../../rctp_pilot/chart_vectors.json",
+ "layout": "../web/data/layout_RCTP.json",
+ "points": "../../rctp_pilot/twy_points.txt",
+ "out": "../web/rctp/georef.json",
+ "styles": {
+  "centerline": {
+   "op": "S",
+   "sc": [
+    0.355,
+    0.355,
+    0.355
+   ],
+   "w": 0.84
+  },
+  "stand_line": {
+   "op": "S",
+   "sc": [
+    0.355,
+    0.355,
+    0.355
+   ],
+   "w": 0.24
+  },
+  "stand_line_dash": {
+   "op": "S",
+   "sc": [
+    0.355,
+    0.355,
+    0.355
+   ],
+   "w": 0.24,
+   "dash": [
+    0.84,
+    0.60001
+   ]
+  },
+  "edge": {
+   "op": "S",
+   "sc": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "w": 0.24,
+   "dash": null
+  },
+  "centerline_alt": {
+   "op": "S",
+   "sc": [
+    0
+   ],
+   "w": 1.0
+  }
+ },
+ "runways": [
+  {
+   "id": "05L/23R",
+   "a": [
+    25.0728944,
+    121.2159861
+   ],
+   "b": [
+    25.0944972,
+    121.2434417
+   ],
+   "fill_bbox": [
+    198.1,
+    573.5,
+    1029.6,
+    588.5
+   ]
+  }
+ ],
+ "runway_lines": [
+  {
+   "id": "05R/23L",
+   "fill_bbox": [
+    130.3,
+    231.4,
+    993.7,
+    246.2
+   ]
+  }
+ ],
+ "net_out": "../web/rctp/chart_net.json",
+ "snap_m": 1.0,
+ "label_gap": {
+  "max_m": 70,
+  "max_offset_m": 0.6,
+  "max_angle_deg": 3
+ },
+ "png": {
+  "png": "RCTP_AD.png",
+  "png_dpi": 300,
+  "png_w": 4961,
+  "png_h": 3508
+ },
+ "stand_label_re": "[ABCD]\\d{1,2}|5[0-2]\\d|6[0-3]\\d",
+ "end_merge_m": 2.0,
+ "name": "Taipei Taoyuan Intl (eAIP chart)",
+ "layout_out": "../web/data/layout_RCTP-CHART.json",
+ "stands_aip": "../../rctp_pilot/ad2_stands.json",
+ "stand_op_re": {
+  "^5\\d\\d$": "cargo"
+ },
+ "taxi_cls": "F",
+ "runways_aip": [
+  {
+   "name": "05L/23R",
+   "width": 60,
+   "ends": [
+    {
+     "ident": "05L",
+     "thr": "250422.42N 1211257.55E",
+     "rwy_end": "250540.19N 1211436.39E"
+    },
+    {
+     "ident": "23R",
+     "thr": "250540.19N 1211436.39E",
+     "rwy_end": "250422.42N 1211257.55E"
+    }
+   ]
+  },
+  {
+   "name": "05R/23L",
+   "width": 60,
+   "ends": [
+    {
+     "ident": "05R",
+     "thr": "250341.15N 1211327.29E",
+     "rwy_end": "250459.76N 1211507.18E"
+    },
+    {
+     "ident": "23L",
+     "thr": "250452.33N 1211457.73E",
+     "rwy_end": "250339.02N 1211324.59E"
+    }
+   ]
+  }
+ ],
+ "sources": {
+  "runways_aip": "eAIP RCTP AD 2.12, AIRAC AMDT 05-26 2026-10-29",
+  "stands_aip": "eAIP RCTP AD 2.8 bay coordinates",
+  "stand_op_re": "AD 2.8 Cargo Apron (Stand 501-525)"
+ },
+ "pavement_out": "../web/rctp/pavement.json",
+ "pavement": {
+  "satellite": "../web/rctp/esri",
+  "boundary_dat": "../../xplane_gateway_20261129/dat/RCTP.dat",
+  "res_m": 0.8,
+  "apron_radius_m": 45,
+  "apron_loose": -4,
+  "open_radius_m": 8,
+  "fill_hole_m2": 1500,
+  "smooth_px": 3.0,
+  "simplify_m": 1.0,
+  "preview": "/private/tmp/claude-501/s/834371635227/scratchpad/pave_final.jpg",
+  "xplane_layout": "../web/data/layout_RCTP.json",
+  "xplane_inset_m": 2,
+  "support_out": "../input/pave_support_RCTP.json",
+  "features": "../web/data/features_RCTP-CHART.json",
+  "cut_lines": [
+   {
+    "note": "一航站楼南侧机坪与三航站楼工地、场外道路的分界：航图、OSM、X-Plane 都没有这条线（X-Plane 把整片工地画成道面），卫星面只能按像素取，停着的飞机、地面设备、阴影把外缘咬成锯齿；东北端那块机坪和陆侧道路、停车场同在一个狭长面里，整面投票输掉，滑行道交叉口留下两个三角洞（12/27 用户指出）。对着 Esri 影像沿道路东南沿描，东北端接到二航站楼机坪角。",
+    "pts": [
+     [
+      -795,
+      368
+     ],
+     [
+      -767,
+      345
+     ],
+     [
+      -672,
+      268
+     ],
+     [
+      -648,
+      252
+     ],
+     [
+      -550,
+      205
+     ],
+     [
+      -495,
+      150
+     ],
+     [
+      -382,
+      50
+     ],
+     [
+      -330,
+      0
+     ],
+     [
+      -280,
+      -80
+     ],
+     [
+      -224,
+      -148
+     ],
+     [
+      -212,
+      -162
+     ]
+    ]
+   }
+  ],
+  "fill_polys": [
+   {
+    "note": "三航站楼工地填成机坪（12/28 用户定：锯齿去掉后外缘仍沿场外道路一折一折，要拉直）。外缘取一航站楼南侧机坪西南角到二航站楼机坪边的公切线，与二航站楼机坪边共线；内侧压过原切线 3 m 与卫星道面接上。",
+    "pts": [
+     [
+      -795,
+      368
+     ],
+     [
+      -206.76,
+      -160.3
+     ],
+     [
+      -222.0,
+      -145.8
+     ],
+     [
+      -278.0,
+      -77.8
+     ],
+     [
+      -328.0,
+      2.2
+     ],
+     [
+      -380.0,
+      52.2
+     ],
+     [
+      -493.0,
+      152.2
+     ],
+     [
+      -548.0,
+      207.2
+     ],
+     [
+      -646.0,
+      254.2
+     ],
+     [
+      -670.0,
+      270.2
+     ],
+     [
+      -765.0,
+      347.2
+     ]
+    ]
+   }
+  ]
+ }
+}

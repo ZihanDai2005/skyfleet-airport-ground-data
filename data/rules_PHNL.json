@@ -1,0 +1,772 @@
+{
+ "holds": [
+  {
+   "id": "RWY-04L_22R-101",
+   "p": [
+    -279.22,
+    -193.43
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 18.4,
+   "w": 25
+  },
+  {
+   "id": "RWY-04R_22L-101",
+   "p": [
+    -279.22,
+    -193.43
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 198.4,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-101",
+   "p": [
+    -279.22,
+    -193.43
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 18.4,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-102",
+   "p": [
+    -883.16,
+    -368.1
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 209.4,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-105",
+   "p": [
+    -1108.98,
+    -381.09
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 240.1,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-108",
+   "p": [
+    -1246.41,
+    -383.92
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 150.0,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-110",
+   "p": [
+    -1209.76,
+    -395.59
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 180.9,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-112",
+   "p": [
+    -1244.71,
+    -197.06
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 17.4,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-142",
+   "p": [
+    -1704.98,
+    -386.36
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 182.4,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-143",
+   "p": [
+    -1699.35,
+    -195.92
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 359.2,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-148",
+   "p": [
+    -1736.09,
+    -369.11
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 238.8,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-152",
+   "p": [
+    -763.8,
+    -371.11
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 144.9,
+   "w": 23
+  },
+  {
+   "id": "RWY-08L_26R-153",
+   "p": [
+    -638.19,
+    -195.41
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 322.9,
+   "w": 23
+  },
+  {
+   "id": "RWY-04R_22L-158",
+   "p": [
+    -404.08,
+    114.77
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 323.0,
+   "w": 23
+  },
+  {
+   "id": "RWY-04R_22L-162",
+   "p": [
+    -97.32,
+    -115.19
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 310.1,
+   "w": 10.5
+  },
+  {
+   "id": "RWY-04L_22R-163",
+   "p": [
+    -509.97,
+    -25.48
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 323.0,
+   "w": 23
+  },
+  {
+   "id": "RWY-04R_22L-163",
+   "p": [
+    -509.97,
+    -25.48
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 143.0,
+   "w": 23
+  },
+  {
+   "id": "RWY-04L_22R-165",
+   "p": [
+    -596.74,
+    -140.73
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 143.0,
+   "w": 23
+  },
+  {
+   "id": "RWY-04L_22R-167",
+   "p": [
+    341.25,
+    -845.66
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 117.9,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-181",
+   "p": [
+    -1874.3,
+    -371.76
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 180.1,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-2",
+   "p": [
+    129.12,
+    -194.27
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 340.8,
+   "w": 10.5
+  },
+  {
+   "id": "RWY-08L_26R-203",
+   "p": [
+    -3316.06,
+    -385.22
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 135.0,
+   "w": 25
+  },
+  {
+   "id": "ILS-04R_22L-22",
+   "p": [
+    -1446.72,
+    1100.05
+   ],
+   "kind": "ils",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 321.0,
+   "w": 7.5
+  },
+  {
+   "id": "RWY-04L_22R-236",
+   "p": [
+    -617.65,
+    -126.86
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 106.1,
+   "w": 25
+  },
+  {
+   "id": "ILS-08L_26R-245",
+   "p": [
+    -3407.25,
+    -88.78
+   ],
+   "kind": "ils",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 45.1,
+   "w": 18
+  },
+  {
+   "id": "RWY-08R_26L-255",
+   "p": [
+    -115.15,
+    1662.52
+   ],
+   "kind": "runway",
+   "runway": "08R/26L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 180.0,
+   "w": 25
+  },
+  {
+   "id": "RWY-08R_26L-256",
+   "p": [
+    -3482.76,
+    1661.52
+   ],
+   "kind": "runway",
+   "runway": "08R/26L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 180.1,
+   "w": 25
+  },
+  {
+   "id": "RWY-08R_26L-257",
+   "p": [
+    -3609.0,
+    1660.11
+   ],
+   "kind": "runway",
+   "runway": "08R/26L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 180.0,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-265",
+   "p": [
+    -3544.51,
+    -457.21
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 133.9,
+   "w": 25,
+   "when": "atc"
+  },
+  {
+   "id": "RWY-08R_26L-292",
+   "p": [
+    -972.97,
+    1647.31
+   ],
+   "kind": "runway",
+   "runway": "08R/26L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 240.7,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-306",
+   "p": [
+    -3355.17,
+    -375.75
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 180.6,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-315",
+   "p": [
+    -1136.68,
+    -193.84
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 329.9,
+   "w": 25
+  },
+  {
+   "id": "RWY-04L_22R-318",
+   "p": [
+    -950.78,
+    126.91
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 150.0,
+   "w": 25
+  },
+  {
+   "id": "ILS-04R_22L-32",
+   "p": [
+    -1511.76,
+    1163.43
+   ],
+   "kind": "ils",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 317.8,
+   "w": 25
+  },
+  {
+   "id": "RWY-04L_22R-320",
+   "p": [
+    -878.38,
+    251.79
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 329.9,
+   "w": 25
+  },
+  {
+   "id": "RWY-04R_22L-320",
+   "p": [
+    -878.38,
+    251.79
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 149.9,
+   "w": 25
+  },
+  {
+   "id": "RWY-04R_22L-322",
+   "p": [
+    -790.67,
+    403.62
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 330.3,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-325",
+   "p": [
+    -3162.64,
+    -374.94
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 209.0,
+   "w": 25
+  },
+  {
+   "id": "ILS-08L_26R-326",
+   "p": [
+    -3167.74,
+    -81.1
+   ],
+   "kind": "ils",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 314.9,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-327",
+   "p": [
+    -3354.33,
+    -196.15
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 359.1,
+   "w": 25
+  },
+  {
+   "id": "ILS-08L_26R-329",
+   "p": [
+    -3354.26,
+    -89.68
+   ],
+   "kind": "ils",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 0.2,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-34",
+   "p": [
+    -3269.67,
+    -182.85
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 348.9,
+   "w": 25
+  },
+  {
+   "id": "ILS-08L_26R-35",
+   "p": [
+    -3323.46,
+    -86.27
+   ],
+   "kind": "ils",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 30.6,
+   "w": 25
+  },
+  {
+   "id": "RWY-08R_26L-36",
+   "p": [
+    -2624.96,
+    1647.32
+   ],
+   "kind": "runway",
+   "runway": "08R/26L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 119.8,
+   "w": 25
+  },
+  {
+   "id": "RWY-08R_26L-38",
+   "p": [
+    10.72,
+    1662.55
+   ],
+   "kind": "runway",
+   "runway": "08R/26L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 180.3,
+   "w": 25
+  },
+  {
+   "id": "RWY-04R_22L-70",
+   "p": [
+    -1130.33,
+    662.15
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 323.3,
+   "w": 25
+  },
+  {
+   "id": "RWY-04L_22R-71",
+   "p": [
+    -1236.26,
+    521.13
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 323.2,
+   "w": 25
+  },
+  {
+   "id": "RWY-04R_22L-71",
+   "p": [
+    -1236.26,
+    521.13
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 143.2,
+   "w": 25
+  },
+  {
+   "id": "RWY-04L_22R-73",
+   "p": [
+    -1321.84,
+    407.64
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 142.6,
+   "w": 25
+  },
+  {
+   "id": "RWY-04L_22R-76",
+   "p": [
+    429.21,
+    -732.2
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 323.6,
+   "w": 25
+  },
+  {
+   "id": "RWY-04R_22L-76",
+   "p": [
+    429.21,
+    -732.2
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 143.6,
+   "w": 25
+  },
+  {
+   "id": "RWY-04R_22L-78",
+   "p": [
+    536.54,
+    -593.17
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 322.2,
+   "w": 25
+  },
+  {
+   "id": "ILS-04R_22L-79",
+   "p": [
+    556.49,
+    -527.39
+   ],
+   "kind": "ils",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 48.5,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-80",
+   "p": [
+    358.73,
+    -378.53
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 233.1,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-82",
+   "p": [
+    85.58,
+    -196.36
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 53.3,
+   "w": 25
+  },
+  {
+   "id": "ILS-04R_22L-88",
+   "p": [
+    -1259.71,
+    877.35
+   ],
+   "kind": "ils",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 233.0,
+   "w": 25
+  },
+  {
+   "id": "RWY-04R_22L-91",
+   "p": [
+    -1621.65,
+    1029.14
+   ],
+   "kind": "runway",
+   "runway": "04R/22L",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 322.8,
+   "w": 25
+  },
+  {
+   "id": "RWY-04L_22R-97",
+   "p": [
+    -235.29,
+    -407.91
+   ],
+   "kind": "runway",
+   "runway": "04L/22R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 191.6,
+   "w": 25
+  },
+  {
+   "id": "RWY-08L_26R-97",
+   "p": [
+    -235.29,
+    -407.91
+   ],
+   "kind": "runway",
+   "runway": "08L/26R",
+   "src": "apt.dat",
+   "tol": 10,
+   "hdg": 191.6,
+   "w": 25
+  }
+ ]
+}
