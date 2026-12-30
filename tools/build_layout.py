@@ -43,10 +43,12 @@ guide_lines：apt.dat 120 标线链按线型切段，[{type, closed, pts}]。typ
   stand_overrides    {机位名: {"op": "cargo"}}       改机位类型 / 等级
   runway_modes       {"27": {"arr": ["27R"], "dep": ["27L"]}}  按跑道方向指定起降分工
   closed_edges       [[节点a, 节点b], ...]           关掉坏掉的滑行边
+  chart_fill         "ICAO.chart_fill.json"          航图补缺文件（tools/chart_fill.py 生成，与本补丁同目录）
 """
 import json
 import math
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I 模式不带脚本目录
@@ -261,6 +263,78 @@ stands = [s for s in stands if s["name"] not in removed]
 for s in stands:
     s.update(patch.get("stand_overrides", {}).get(s["name"], {}))
 
+# ---------- 航图补缺（tools/chart_fill.py 生成，patch 的 "chart_fill" 键指向文件） ----------
+# X-Plane 数据整块缺失的机坪：道面、滑行线、滑行边、机位从矢量航图补，已有数据不动（规则见 chart_fill.py 文件头）。
+# joins：补进来的悬空节点接到现有滑行边上 —— 在投影点拆开那条边（继承原边属性），悬空节点并到拆分点上
+# （不另连短边：航图引入弧和现有中线几乎相切，补一条短边会在接口处折返，质检 174° 急转）。
+# SKIP_CHART_FILL=1 时不合并（chart_fill.py 自己要一份不带补缺的底图）。
+chart_fill = {}
+if patch.get("chart_fill") and os.environ.get("SKIP_CHART_FILL") != "1":
+    chart_fill = json.load(open(os.path.join(os.path.dirname(os.path.abspath(patch_path)), patch["chart_fill"])))
+    nodes.update(chart_fill.get("nodes", {}))
+    edges.extend([list(e) for e in chart_fill.get("edges", [])])
+    # joins：补进来的悬空节点接到现有滑行边上。按位置找当前最近的现有边（不按原边 id：同一条边被前一个接点拆开后，
+    # 第二个接点按 id 找不到，会被静默跳过，留下悬空线头 —— 12/30 用户截图）；投影离边端点 < 6 m 就直接接到端点（路口转角）
+    cf_ids_ = set(chart_fill.get("nodes", {}))
+    n_join_ = 0
+    for j_ in chart_fill.get("joins", []):
+        Q_ = nodes[j_["node"]]
+        best_ = None
+        for k, e in enumerate(edges):
+            if e[0] in cf_ids_ or e[1] in cf_ids_ or e[3] == "R":
+                continue
+            A_, B_ = nodes[e[0]], nodes[e[1]]
+            dx_, dy_ = B_[0] - A_[0], B_[1] - A_[1]; L2_ = dx_ * dx_ + dy_ * dy_ or 1.0
+            u_ = max(0.0, min(1.0, ((Q_[0] - A_[0]) * dx_ + (Q_[1] - A_[1]) * dy_) / L2_))
+            pr_ = [A_[0] + dx_ * u_, A_[1] + dy_ * u_]
+            dd_ = math.dist(pr_, Q_)
+            if dd_ <= 20 and (best_ is None or dd_ < best_[0]):
+                best_ = (dd_, k, u_, pr_)
+        if best_ is None:
+            print(icao, "join 找不到 20 m 内的现有滑行边：", j_["node"]); continue
+        _, k_, u_, pr_ = best_
+        e_ = edges[k_]; A_, B_ = nodes[e_[0]], nodes[e_[1]]
+        if math.dist(pr_, A_) < 6:
+            mid_ = e_[0]
+        elif math.dist(pr_, B_) < 6:
+            mid_ = e_[1]
+        else:
+            mid_ = f"CJ{k_}_{j_['node']}"
+            nodes[mid_] = [round(pr_[0], 2), round(pr_[1], 2)]
+            edges[k_:k_ + 1] = [[e_[0], mid_, *e_[2:]], [mid_, e_[1], *e_[2:]]]
+        n_join_ += 1
+        jn_ = j_["node"]
+        edges = [[mid_ if x == jn_ else x for x in e[:2]] + e[2:] for e in edges]
+        edges = [e for e in edges if e[0] != e[1]]
+        nodes.pop(jn_, None)
+    print(icao, f"航图补线接到现有滑行网 {n_join_}/{len(chart_fill.get('joins', []))} 处")
+    cf_removed = set(chart_fill.get("remove_stands", []))
+    stands = [s for s in stands if s["name"] not in cf_removed]
+    for s in stands:
+        s.update(chart_fill.get("stand_overrides", {}).get(s["name"], {}))
+    have_ = {s["name"] for s in stands}
+    stands.extend(s for s in chart_fill.get("stands", []) if s["name"] not in have_)
+    guide_lines.extend(chart_fill.get("guide_lines", []))
+
+# 隐藏区（航图上的施工区 / 临时停用区，chart_fill 的 hide_areas）：穿过的滑行边、引导线去掉，区内机位删掉，道面在拼缝前挖掉
+hide_polys = []
+if chart_fill.get("hide_areas"):
+    from shapely.geometry import LineString as _LS, Point as _Pt, Polygon as _PG
+    hide_polys = [_PG(a["ring"]) for a in chart_fill["hide_areas"]]
+    _hit = lambda g: any(h.intersects(g) for h in hide_polys)
+    n0_ = len(edges)
+    edges = [e for e in edges if not _hit(_LS([nodes[e[0]], nodes[e[1]]]))]
+    used_ = {e[0] for e in edges} | {e[1] for e in edges}
+    nodes = {k: v for k, v in nodes.items() if k in used_}
+    g0_ = len(guide_lines)
+    guide_lines = [g for g in guide_lines if len(g["pts"]) < 2 or not _hit(_LS(g["pts"]))]
+    m0_ = len(markings)
+    _mpts = lambda d: [float(v) for v in re.findall(r"-?\d+\.?\d*", d)]
+    markings = [d for d in markings if not (lambda v: len(v) >= 4 and _hit(_LS(list(zip(v[0::2], v[1::2])))))(_mpts(d))]
+    s0_ = len(stands)
+    stands = [s for s in stands if not _hit(_Pt(s["p"]))]
+    print(icao, f"隐藏区 {len(hide_polys)} 块：去掉滑行边 {n0_ - len(edges)}、引导线 {g0_ - len(guide_lines)}、标线 {m0_ - len(markings)}、机位 {s0_ - len(stands)}")
+
 # ---------- DSF 贴地画线 guide_lines_extra ----------
 LINE_TYPE_EXTRA = {}  # 没有数字前缀的 lib/airport/lines/*.lin -> 1000+ 自定义 type（目前 4 个机场都没有）
 guide_lines_extra, line_stat = [], {}
@@ -365,6 +439,8 @@ if os.path.exists(dsf_path):
             dsf_stat["dropped"] += 1; dsf_stat["dropped_m2"] += area
 else:
     print("WARN 没有 DSF 文本，pavement_extra 为空：", dsf_path)
+
+pavement_extra.extend(d for d in chart_fill.get("pavement_extra", []) if d)
 
 # ---------- 跑道画在道面之上：扣掉压在跑道上的道面；道肩补成道面（规则见文件头） ----------
 from shapely.geometry import LineString as _LS, Polygon as _Poly  # noqa: E402
@@ -502,6 +578,15 @@ SEAM_R = 0.75
 
 
 import shapely  # noqa: E402
+if hide_polys:
+    _hu = _union(hide_polys)
+    def _clip_hide(d):
+        g = _evenodd(_page_rings(d)) if d else None
+        if g is None or g.is_empty or not g.intersects(_hu):
+            return d
+        return _poly_svg(_area_only(g.difference(_hu))) or None
+    pavement = [x for x in (_clip_hide(d) for d in pavement) if x]
+    pavement_extra = [x for x in (_clip_hide(d) for d in pavement_extra) if x]
 seam_stat = dict(n=0, m2=0.0)
 _parts = [g for g in (_evenodd(_page_rings(d)) for d in pavement + pavement_extra if d) if g is not None and not g.is_empty]
 if _parts:
