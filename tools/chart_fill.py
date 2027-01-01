@@ -20,6 +20,7 @@
      等级按与相邻平行机位的横向间距推（可用翼展 = 间距 − 净距，同 chart_layout.py），config.cls_cap 可再压。
      附近 jet_bridge_radius_m 内有廊桥（features.jet_bridges）的记 gate，否则 tie_down；用途按 op_re。
      编号圈到停止点补一段直线进 guide_lines，模拟从停止点沿机尾方向追得到引入线。
+     config.stop_fix 对单个补出的机位按影像修正停止点（{机位: {along, lateral}}），编号圈到停止点的引入短线跟着接到新停止点。
   5. 已有机位的修正（移位、改属性、删除）写在 config.stand_fixes，原样并入补丁的 stand_overrides / remove_stands；
      lateral_fix 列出的机位按图上引入线做横向平移（纵向不动：图上没有停止位置）。
 """
@@ -389,6 +390,11 @@ for name in cfg['stands']:
                 print(f'  {name} 停止点按道面边缘回缩：{al} → {max(ex - cfg.get("clamp_m", 6), 10):.0f} m')
                 al = max(ex - cfg.get('clamp_m', 6), 10)
         stop = C + d * al
+    fx = cfg.get('stop_fix', {}).get(name)
+    if fx:
+        # 影像量过的停止点修正（along 沿机头 +，lateral 向左 +，单位 m）：编号圈 + along[等级] 是按别处机位标定的，个别机位与地面画的引入线 / 停止线不符
+        stop = stop + d * fx['along'] + np.array([d[1], -d[0]]) * fx['lateral']
+        print(f'  {name} 停止点按影像修正：沿机头 {fx["along"]:+.1f} m、向左 {fx["lateral"]:+.1f} m')
     hdg = math.degrees(math.atan2(d[0], -d[1])) % 360
     op = next((v for k, v in cfg['op_re'].items() if re.fullmatch(k, name)), 'airline')
     near_bridge = any(bl.distance(Point(stop)) <= cfg.get('jet_bridge_radius_m', 25) for bl in bridges)

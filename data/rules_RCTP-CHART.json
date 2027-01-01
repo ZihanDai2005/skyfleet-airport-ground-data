@@ -442,5 +442,168 @@
    "hdg": 319.0,
    "w": 25
   }
+ ],
+ "md_caps": [
+  {
+   "stand": "C2",
+   "models": [
+    "SM_AIRBUS_A330_200_F",
+    "SM_BOEING_737_800_BCF",
+    "SM_BOEING_757_200_PCF",
+    "SM_BOEING_757_200_PF",
+    "SM_BOEING_757_200_SF"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或它的托盘列车摆不下（12/31 fullscan MDONLY，gse.js e947557f + pbb.js 46f6f581 + gse_spec ed194413；只排平台车、只看楼 / 廊桥 / 本机等固定障碍，全部进场候选都被挡）：BOEING_757_200_PF/BOEING_757_200_SF/BOEING_757_200_PCF：托盘列车 mdlM:train: 廊桥 jb255_-528_285_-517 @4.5；托盘列车 mdlM~d:train: 廊桥 jb255_-528_285_-517 @68.4 | AIRBUS_A330_200_F：托盘列车 mdlM:train: 廊桥 jb255_-528_285_-517 @4.5；托盘列车 mdlM~d:train: 廊桥 jb255_-528_285_-517 @68.5 | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：BOEING_737_800_BCF：C2#47:mdlM:train: 廊桥 jb255_-528_285_-517 @4.5；C2#47:mdlM~d:train: 廊桥 jb255_-528_285_-517 @68.4"
+  },
+  {
+   "stand": "C10",
+   "models": [
+    "SM_AIRBUS_A330_200_F",
+    "SM_BOEING_767_300_F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或它的托盘列车摆不下（12/31 fullscan MDONLY，gse.js e947557f + pbb.js 46f6f581 + gse_spec ed194413；只排平台车、只看楼 / 廊桥 / 本机等固定障碍，全部进场候选都被挡）：AIRBUS_A330_200_F（全流程扫描 gse.js f2f2bf8e + gselive.js 09dcb057 + gse_spec b1b1f367 + sim.js 9457a220：货运航班不靠桥，L1 机组客梯全程在位，平台车只能从缩回的廊桥和客梯之间进出，出港段没有时间上的让法）：mdlM: 进场方向都被挡住 车 stairsL1；mdlM~d: 进场方向都被挡住 车 stairsL1~d | BOEING_767_300_F（全流程扫描 gse.js f2f2bf8e + gselive.js 09dcb057 + gse_spec b1b1f367 + sim.js 9457a220：货运航班不靠桥，L1 机组客梯全程在位，平台车只能从缩回的廊桥和客梯之间进出，出港段没有时间上的让法）：mdlM: 进场方向都被挡住 车 stairsL1；mdlM~d: 进场方向都被挡住 车 stairsL1~d"
+  },
+  {
+   "stand": "A9",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_767_300_F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或它的托盘列车摆不下（12/31 fullscan MDONLY，gse.js e947557f + pbb.js 46f6f581 + gse_spec ed194413；只排平台车、只看楼 / 廊桥 / 本机等固定障碍，全部进场候选都被挡）：BOEING_767_300_F（全流程扫描 gse.js f2f2bf8e + gselive.js 09dcb057 + gse_spec b1b1f367 + sim.js 9457a220：货运航班不靠桥，L1 机组客梯全程在位，平台车只能从缩回的廊桥和客梯之间进出，出港段没有时间上的让法）：mdlM: 进场方向都被挡住 车 stairsL1 | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb125_-1011_108_-1014 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb125_-1011_108_-1014 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 2.18 m"
+  },
+  {
+   "stand": "D5",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-162_-774_-182_-782 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-162_-774_-182_-782 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 0.31 m"
+  },
+  {
+   "stand": "C9",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-141_-199_-116_-208 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-141_-199_-116_-208 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.26 m"
+  },
+  {
+   "stand": "C8",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-83_-247_-63_-255 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-83_-247_-63_-255 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 2.80 m"
+  },
+  {
+   "stand": "C7",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-27_-297_-5_-305 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-27_-297_-5_-305 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.52 m"
+  },
+  {
+   "stand": "C6",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb30_-346_50_-355 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb30_-346_50_-355 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 0.00 m"
+  },
+  {
+   "stand": "A7",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 楼 @2.7；mdlM~d: 进场方向都被挡住 楼 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 1.06 m（其余方向压楼）"
+  },
+  {
+   "stand": "C5",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_737_800_BCF"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 3.40 m | 12/31 全流程增量（货运航班不靠桥，L1 机组梯全程在位，平台车 / 机组梯被固定障碍或梯子挡住，没有时间上的让法），gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：BOEING_737_800_BCF：stairsL1: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @2.3；stairsL1~d: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @55.0；侵入深度：stairsL1 最好的进场方式也压进廊桥 0.03 m"
+  },
+  {
+   "stand": "A6",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 楼 @2.7；mdlM~d: 进场方向都被挡住 楼 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 1.20 m（其余方向压楼）"
+  },
+  {
+   "stand": "C4",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb143_-444_165_-452 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb143_-444_165_-452 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.55 m"
+  },
+  {
+   "stand": "A5",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 楼 @2.7；mdlM~d: 进场方向都被挡住 楼 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 1.21 m（其余方向压楼）"
+  },
+  {
+   "stand": "C3",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb205_-487_224_-491 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb205_-487_224_-491 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 0.59 m"
+  },
+  {
+   "stand": "A4",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb463_-1273_438_-1275 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb463_-1273_438_-1275 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 0.14 m（其余方向压楼）"
+  },
+  {
+   "stand": "B9",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb391_-632_411_-638 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb391_-632_411_-638 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 2.80 m"
+  },
+  {
+   "stand": "B8",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb435_-709_455_-709 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb435_-709_455_-709 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.17 m（其余方向压楼）"
+  },
+  {
+   "stand": "B7",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb492_-770_520_-779 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb492_-770_520_-779 @67.0；侵入深度：mdlM 最好的进场方式也压进廊桥 1.14 m（其余方向压楼）"
+  },
+  {
+   "stand": "B6",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb560_-817_595_-820 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb560_-817_595_-820 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 0.76 m（其余方向压楼）"
+  },
+  {
+   "stand": "B5",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb623_-872_647_-873 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb623_-872_647_-873 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.04 m（其余方向压楼）"
+  },
+  {
+   "stand": "B3",
+   "models": [
+    "SM_AIRBUS_A320_200_P2F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb770_-988_781_-968 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb770_-988_781_-968 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 3.07 m"
+  },
+  {
+   "stand": "A1",
+   "models": [
+    "SM_BOEING_737_800_BCF"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 全流程增量（货运航班不靠桥，L1 机组梯全程在位，平台车 / 机组梯被固定障碍或梯子挡住，没有时间上的让法），gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：BOEING_737_800_BCF：mdlM: 进场方向都被挡住 楼 @2.7"
+  }
  ]
 }
