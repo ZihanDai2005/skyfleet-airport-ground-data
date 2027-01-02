@@ -449,27 +449,33 @@
    "models": [
     "SM_AIRBUS_A330_200_F",
     "SM_BOEING_737_800_BCF",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F",
     "SM_BOEING_757_200_PCF",
     "SM_BOEING_757_200_PF",
     "SM_BOEING_757_200_SF"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或它的托盘列车摆不下（12/31 fullscan MDONLY，gse.js e947557f + pbb.js 46f6f581 + gse_spec ed194413；只排平台车、只看楼 / 廊桥 / 本机等固定障碍，全部进场候选都被挡）：BOEING_757_200_PF/BOEING_757_200_SF/BOEING_757_200_PCF：托盘列车 mdlM:train: 廊桥 jb255_-528_285_-517 @4.5；托盘列车 mdlM~d:train: 廊桥 jb255_-528_285_-517 @68.4 | AIRBUS_A330_200_F：托盘列车 mdlM:train: 廊桥 jb255_-528_285_-517 @4.5；托盘列车 mdlM~d:train: 廊桥 jb255_-528_285_-517 @68.5 | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：BOEING_737_800_BCF：C2#47:mdlM:train: 廊桥 jb255_-528_285_-517 @4.5；C2#47:mdlM~d:train: 廊桥 jb255_-528_285_-517 @68.4"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或它的托盘列车摆不下（12/31 fullscan MDONLY，gse.js e947557f + pbb.js 46f6f581 + gse_spec ed194413；只排平台车、只看楼 / 廊桥 / 本机等固定障碍，全部进场候选都被挡）：BOEING_757_200_PF/BOEING_757_200_SF/BOEING_757_200_PCF：托盘列车 mdlM:train: 廊桥 jb255_-528_285_-517 @4.5；托盘列车 mdlM~d:train: 廊桥 jb255_-528_285_-517 @68.4 | AIRBUS_A330_200_F：托盘列车 mdlM:train: 廊桥 jb255_-528_285_-517 @4.5；托盘列车 mdlM~d:train: 廊桥 jb255_-528_285_-517 @68.5 | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：BOEING_737_800_BCF：C2#47:mdlM:train: 廊桥 jb255_-528_285_-517 @4.5；C2#47:mdlM~d:train: 廊桥 jb255_-528_285_-517 @68.4 | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 3.58 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 3.58 m"
   },
   {
    "stand": "C10",
    "models": [
     "SM_AIRBUS_A330_200_F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F",
     "SM_BOEING_767_300_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或它的托盘列车摆不下（12/31 fullscan MDONLY，gse.js e947557f + pbb.js 46f6f581 + gse_spec ed194413；只排平台车、只看楼 / 廊桥 / 本机等固定障碍，全部进场候选都被挡）：AIRBUS_A330_200_F（全流程扫描 gse.js f2f2bf8e + gselive.js 09dcb057 + gse_spec b1b1f367 + sim.js 9457a220：货运航班不靠桥，L1 机组客梯全程在位，平台车只能从缩回的廊桥和客梯之间进出，出港段没有时间上的让法）：mdlM: 进场方向都被挡住 车 stairsL1；mdlM~d: 进场方向都被挡住 车 stairsL1~d | BOEING_767_300_F（全流程扫描 gse.js f2f2bf8e + gselive.js 09dcb057 + gse_spec b1b1f367 + sim.js 9457a220：货运航班不靠桥，L1 机组客梯全程在位，平台车只能从缩回的廊桥和客梯之间进出，出港段没有时间上的让法）：mdlM: 进场方向都被挡住 车 stairsL1；mdlM~d: 进场方向都被挡住 车 stairsL1~d"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或它的托盘列车摆不下（12/31 fullscan MDONLY，gse.js e947557f + pbb.js 46f6f581 + gse_spec ed194413；只排平台车、只看楼 / 廊桥 / 本机等固定障碍，全部进场候选都被挡）：AIRBUS_A330_200_F（全流程扫描 gse.js f2f2bf8e + gselive.js 09dcb057 + gse_spec b1b1f367 + sim.js 9457a220：货运航班不靠桥，L1 机组客梯全程在位，平台车只能从缩回的廊桥和客梯之间进出，出港段没有时间上的让法）：mdlM: 进场方向都被挡住 车 stairsL1；mdlM~d: 进场方向都被挡住 车 stairsL1~d | BOEING_767_300_F（全流程扫描 gse.js f2f2bf8e + gselive.js 09dcb057 + gse_spec b1b1f367 + sim.js 9457a220：货运航班不靠桥，L1 机组客梯全程在位，平台车只能从缩回的廊桥和客梯之间进出，出港段没有时间上的让法）：mdlM: 进场方向都被挡住 车 stairsL1；mdlM~d: 进场方向都被挡住 车 stairsL1~d | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 6.01 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 6.01 m"
   },
   {
    "stand": "A9",
    "models": [
     "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F",
     "SM_BOEING_767_300_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或它的托盘列车摆不下（12/31 fullscan MDONLY，gse.js e947557f + pbb.js 46f6f581 + gse_spec ed194413；只排平台车、只看楼 / 廊桥 / 本机等固定障碍，全部进场候选都被挡）：BOEING_767_300_F（全流程扫描 gse.js f2f2bf8e + gselive.js 09dcb057 + gse_spec b1b1f367 + sim.js 9457a220：货运航班不靠桥，L1 机组客梯全程在位，平台车只能从缩回的廊桥和客梯之间进出，出港段没有时间上的让法）：mdlM: 进场方向都被挡住 车 stairsL1 | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb125_-1011_108_-1014 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb125_-1011_108_-1014 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 2.18 m"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或它的托盘列车摆不下（12/31 fullscan MDONLY，gse.js e947557f + pbb.js 46f6f581 + gse_spec ed194413；只排平台车、只看楼 / 廊桥 / 本机等固定障碍，全部进场候选都被挡）：BOEING_767_300_F（全流程扫描 gse.js f2f2bf8e + gselive.js 09dcb057 + gse_spec b1b1f367 + sim.js 9457a220：货运航班不靠桥，L1 机组客梯全程在位，平台车只能从缩回的廊桥和客梯之间进出，出港段没有时间上的让法）：mdlM: 进场方向都被挡住 车 stairsL1 | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb125_-1011_108_-1014 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb125_-1011_108_-1014 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 2.18 m | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 7.28 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.4；侵入深度：mdlN 最好的进场方式也压进楼 7.28 m"
   },
   {
    "stand": "D5",
@@ -481,115 +487,147 @@
   {
    "stand": "C9",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-141_-199_-116_-208 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-141_-199_-116_-208 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.26 m"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-141_-199_-116_-208 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-141_-199_-116_-208 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.26 m | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 5.78 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 5.78 m"
   },
   {
    "stand": "C8",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-83_-247_-63_-255 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-83_-247_-63_-255 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 2.80 m"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-83_-247_-63_-255 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-83_-247_-63_-255 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 2.80 m | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 5.51 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 5.51 m"
   },
   {
    "stand": "C7",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-27_-297_-5_-305 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-27_-297_-5_-305 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.52 m"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb-27_-297_-5_-305 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb-27_-297_-5_-305 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.52 m | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 5.04 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 5.04 m"
   },
   {
    "stand": "C6",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb30_-346_50_-355 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb30_-346_50_-355 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 0.00 m"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb30_-346_50_-355 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb30_-346_50_-355 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 0.00 m | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 5.01 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 5.01 m"
   },
   {
    "stand": "A7",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 楼 @2.7；mdlM~d: 进场方向都被挡住 楼 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 1.06 m（其余方向压楼）"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 楼 @2.7；mdlM~d: 进场方向都被挡住 楼 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 1.06 m（其余方向压楼） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 16.18 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 16.18 m"
   },
   {
    "stand": "C5",
    "models": [
     "SM_AIRBUS_A320_200_P2F",
-    "SM_BOEING_737_800_BCF"
+    "SM_BOEING_737_800_BCF",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 3.40 m | 12/31 全流程增量（货运航班不靠桥，L1 机组梯全程在位，平台车 / 机组梯被固定障碍或梯子挡住，没有时间上的让法），gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：BOEING_737_800_BCF：stairsL1: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @2.3；stairsL1~d: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @55.0；侵入深度：stairsL1 最好的进场方式也压进廊桥 0.03 m"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 3.40 m | 12/31 全流程增量（货运航班不靠桥，L1 机组梯全程在位，平台车 / 机组梯被固定障碍或梯子挡住，没有时间上的让法），gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：BOEING_737_800_BCF：stairsL1: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @2.3；stairsL1~d: 进场方向都被挡住 廊桥 jb83_-391_107_-402 @55.0；侵入深度：stairsL1 最好的进场方式也压进廊桥 0.03 m | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 4.53 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 4.53 m"
   },
   {
    "stand": "A6",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 楼 @2.7；mdlM~d: 进场方向都被挡住 楼 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 1.20 m（其余方向压楼）"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 楼 @2.7；mdlM~d: 进场方向都被挡住 楼 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 1.20 m（其余方向压楼） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 15.77 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 15.77 m"
   },
   {
    "stand": "C4",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb143_-444_165_-452 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb143_-444_165_-452 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.55 m"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb143_-444_165_-452 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb143_-444_165_-452 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.55 m | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 4.26 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 4.26 m"
   },
   {
    "stand": "A5",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 楼 @2.7；mdlM~d: 进场方向都被挡住 楼 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 1.21 m（其余方向压楼）"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 楼 @2.7；mdlM~d: 进场方向都被挡住 楼 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 1.21 m（其余方向压楼） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 9.47 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 9.47 m"
   },
   {
    "stand": "C3",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb205_-487_224_-491 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb205_-487_224_-491 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 0.59 m"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb205_-487_224_-491 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb205_-487_224_-491 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 0.59 m | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 4.03 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 4.03 m"
   },
   {
    "stand": "A4",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb463_-1273_438_-1275 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb463_-1273_438_-1275 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 0.14 m（其余方向压楼）"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb463_-1273_438_-1275 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb463_-1273_438_-1275 @67.4；侵入深度：mdlM 最好的进场方式也压进廊桥 0.14 m（其余方向压楼） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 9.14 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 9.14 m"
   },
   {
    "stand": "B9",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb391_-632_411_-638 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb391_-632_411_-638 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 2.80 m"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb391_-632_411_-638 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb391_-632_411_-638 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 2.80 m | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 10.82 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 10.82 m"
   },
   {
    "stand": "B8",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb435_-709_455_-709 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb435_-709_455_-709 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.17 m（其余方向压楼）"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb435_-709_455_-709 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb435_-709_455_-709 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.17 m（其余方向压楼） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.2；侵入深度：mdlN 最好的进场方式也压进楼 9.36 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.2；侵入深度：mdlN 最好的进场方式也压进楼 9.36 m"
   },
   {
    "stand": "B7",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb492_-770_520_-779 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb492_-770_520_-779 @67.0；侵入深度：mdlM 最好的进场方式也压进廊桥 1.14 m（其余方向压楼）"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb492_-770_520_-779 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb492_-770_520_-779 @67.0；侵入深度：mdlM 最好的进场方式也压进廊桥 1.14 m（其余方向压楼） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.2；侵入深度：mdlN 最好的进场方式也压进楼 15.18 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.2；侵入深度：mdlN 最好的进场方式也压进楼 15.18 m"
   },
   {
    "stand": "B6",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb560_-817_595_-820 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb560_-817_595_-820 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 0.76 m（其余方向压楼）"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb560_-817_595_-820 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb560_-817_595_-820 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 0.76 m（其余方向压楼） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.2；侵入深度：mdlN 最好的进场方式也压进楼 14.65 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.2；侵入深度：mdlN 最好的进场方式也压进楼 14.65 m"
   },
   {
    "stand": "B5",
    "models": [
-    "SM_AIRBUS_A320_200_P2F"
+    "SM_AIRBUS_A320_200_P2F",
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
    ],
-   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb623_-872_647_-873 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb623_-872_647_-873 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.04 m（其余方向压楼）"
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 MDONLY 增量，gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：AIRBUS_A320_200_P2F：mdlM: 进场方向都被挡住 廊桥 jb623_-872_647_-873 @2.7；mdlM~d: 进场方向都被挡住 廊桥 jb623_-872_647_-873 @67.1；侵入深度：mdlM 最好的进场方式也压进廊桥 1.04 m（其余方向压楼） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.2；侵入深度：mdlN 最好的进场方式也压进楼 10.97 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.2；侵入深度：mdlN 最好的进场方式也压进楼 10.97 m"
   },
   {
    "stand": "B3",
@@ -604,6 +642,30 @@
     "SM_BOEING_737_800_BCF"
    ],
    "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 12/31 全流程增量（货运航班不靠桥，L1 机组梯全程在位，平台车 / 机组梯被固定障碍或梯子挡住，没有时间上的让法），gse.js 4755aa88 + spec 443c4047 + sim 2d6ab182：BOEING_737_800_BCF：mdlM: 进场方向都被挡住 楼 @2.7"
+  },
+  {
+   "stand": "D1",
+   "models": [
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.5；侵入深度：mdlN 最好的进场方式也压进楼 0.11 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.4；侵入深度：mdlN 最好的进场方式也压进楼 0.11 m"
+  },
+  {
+   "stand": "A8",
+   "models": [
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.4；侵入深度：mdlN 最好的进场方式也压进楼 6.27 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.4；侵入深度：mdlN 最好的进场方式也压进楼 6.27 m"
+  },
+  {
+   "stand": "C1",
+   "models": [
+    "SM_BOEING_747_200_F",
+    "SM_BOEING_747_400_F"
+   ],
+   "why": "主货舱平台车（mdl）进不了主货舱门、或 L1 机组梯靠不上（ground-audit fullscan） | 1/1 MDONLY 增量，747-400F / 747-200F 机头门平台车补扫（gse_spec 6498063d、sim bf09b748、gse.js 3e1bc818、gselive 719aa581；平台车只能从机头正前方沿中线直进直出，进场线是唯一的一条）：BOEING_747_400_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 3.59 m | BOEING_747_200_F：mdlN: 进出路线被挡住 楼 @2.7；mdlN~d: 进出路线被挡住 楼 @62.1；侵入深度：mdlN 最好的进场方式也压进楼 3.59 m"
   }
  ]
 }
